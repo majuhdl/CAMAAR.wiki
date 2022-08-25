@@ -10,6 +10,17 @@ Maria Julia Dias Lima / Matrícula: 170151140
 Scrum Master: Pericles Carvalho
 Product Owner: Maria Julia
 
+Escopo: Issues 38 e Issue 39
+
+Problemática apresentada:
+
+As informações geradas pelas pesquisas feitas pelos coordenadores não são gerenciadas e armazenadas por bancos de dados.
+
+  
+Objetivo: 
+
+Promover gerenciamento das pesquisas enviadas pelo departamento por meio de banco de dados gerando consistência aos dados.
+
 Apresentação: [Wiki](https://sites.google.com/view/menupricipal/in%C3%ADcio)
 
 Este aplicativo tem  Cammar Grupo/01 é composto por quatro módulos distintos: Menu Principal, Coordenador, Professor e Aluno.
