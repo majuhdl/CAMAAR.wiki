@@ -6,3 +6,6 @@ Nataly Lacerda de Oliveira / Matrícula: 190093838
 Cristiane Damacena Gonçalves de Oliveira / Matrícula 180047906
 Pericles Junior de Carvalho / Matrícula 180129520
 Maria Julia Dias Lima / Matrícula: 170151140
+
+Scrum Master: Pericles Carvalho
+Product Owner: Maria Julia
