@@ -15,7 +15,8 @@ Apresentação: [Wiki](https://sites.google.com/view/menupricipal/in%C3%ADcio)
 Este aplicativo tem  Cammar Grupo/01 é composto por quatro módulos distintos: Menu Principal, Coordenador, Professor e Aluno.
 
 Módulo Menu principal: 
-Tem como funcionalidades envolvidas: cadastro de usuário, acesso conforme perfil do usuário divididos: em Coordenador, Professor e Aluno
+
+Tem como funcionalidades envolvidas promover acesso ao cadastro de usuário, acesso conforme perfil do usuário divididos: em Coordenador, Professor e Aluno
 
 Módulo Coordenador:
 
