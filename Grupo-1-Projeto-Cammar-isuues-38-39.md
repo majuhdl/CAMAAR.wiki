@@ -28,8 +28,8 @@ Neste módulo o usuário com perfil de coordenador terá acesso as funcionalidad
 Módulo Professor:
 
 Neste módulo o usuário com perfil de professor terá acesso as funcionalidade do aplicativo.
-Responder as pesquisa de satisfação por meio questionário enviados pelo coordenador;
-Ter a acesso a relatórios das pesquisa com relacionados a alunos.
+* Responder as pesquisa de satisfação por meio questionário enviados pelo coordenador;
+* Ter a acesso a relatórios das pesquisa com relacionados a alunos.
 
 Módulo Aluno:
 
