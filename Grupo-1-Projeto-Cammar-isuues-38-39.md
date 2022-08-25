@@ -11,3 +11,16 @@ Scrum Master: Pericles Carvalho
 Product Owner: Maria Julia
 
 Apresentação: [Wiki](https://sites.google.com/view/menupricipal/in%C3%ADcio)
+
+Este aplicativo tem  Cammar Grup0-01 é composto por quatro módulos distintos: Menu Principal, Coordenador, Professor e Aluno.
+
+Módulo: Menu principal
+
+
+Módulo: Coordenador
+
+
+Módulo: Professor 
+
+
+Módulo: Aluno
