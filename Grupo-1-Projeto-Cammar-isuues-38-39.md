@@ -18,6 +18,7 @@ Módulo Menu principal:
 Tem como funcionalidades envolvidas: cadastro de usuário, acesso conforme perfil do usuário divididos: em Coordenador, Professor e Aluno
 
 Módulo Coordenador:
+
 Neste módulo o usuário com perfil de coordenador terá acesso as funcionalidade do aplicativo
 * Confeccionar pesquisa de satisfação por meio de questionários;
 * Enviar pesquisa por meio de seleção dos alunos e professores cadastrados no sistema SIGA da Unb;
@@ -25,9 +26,12 @@ Neste módulo o usuário com perfil de coordenador terá acesso as funcionalidad
 * Responder a pesquisa caso que como Coordenador também sejam professores.
 
 Módulo Professor:
+
 Neste módulo o usuário com perfil de professor terá acesso as funcionalidade do aplicativo.
 Responder as pesquisa de satisfação por meio questionário enviados pelo coordenador;
 Ter a acesso a relatórios das pesquisa com relacionados a alunos.
 
 Módulo Aluno:
+
+Neste módulo o usuário com perfil de aluno terá acesso as funcionalidade do aplicativo.
 * Responder as pesquisa de satisfação por meio questionário enviados pelo coordenador
