@@ -38,7 +38,7 @@ Neste módulo o usuário com perfil de coordenador terá acesso as funcionalidad
 * Confeccionar pesquisa de satisfação por meio de questionários;
 * Enviar pesquisa por meio de seleção dos alunos e professores cadastrados no sistema SIGA da Unb;
 * Ter acesso a relatório das pesquisas realizadas
-* Responder a pesquisa caso que como Coordenador também seja professor.
+* Responder a pesquisa caso seja Coordenador também tenha a ocupação de professor.
 
 Módulo Professor:
 
