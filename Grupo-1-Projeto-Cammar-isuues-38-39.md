@@ -16,7 +16,10 @@ Este aplicativo tem  Cammar Grupo/01 é composto por quatro módulos distintos: 
 
 Módulo Menu principal: 
 
-Tem como funcionalidades envolvidas promover acesso ao cadastro de usuário, acesso conforme perfil do usuário divididos: em Coordenador, Professor e Aluno
+Tem como funcionalidades envolvidas:
+
+* Promover acesso ao cadastro de usuário;
+* Promover acesso conforme perfil do usuário divididos: em Coordenador, Professor e Aluno
 
 Módulo Coordenador:
 
